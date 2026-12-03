@@ -73,7 +73,7 @@
   force = true
 
 # Ajoute le 19/10/2026 (audit du 18/10) : fichiers internes qui etaient servis publiquement, dont une
-# ancienne version complete de l'application (index_1.html) et l'ancienne fonction Vercel sans limite.
+# ancienne version complete de l'application (index_1.html, retiree du depot le 03/12/2026) et l'ancienne fonction Vercel sans limite.
 [[redirects]]
   from = "/index_1.html"
   to = "/404.html"
