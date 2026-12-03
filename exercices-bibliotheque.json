@@ -212,12 +212,12 @@
         "x1"
       ],
       "suivants": [
-        "x6",
-        "x16"
+        "x6"
       ],
       "similaires": [
         "e5",
-        "e26"
+        "e26",
+        "x16"
       ],
       "tags": [
         "echauffement",
@@ -304,11 +304,11 @@
         "x6"
       ],
       "suivants": [
-        "x9",
         "x31"
       ],
       "similaires": [
-        "e44"
+        "e44",
+        "x9"
       ],
       "tags": [
         "dribble",
@@ -394,7 +394,8 @@
         "x6"
       ],
       "suivants": [
-        "x30"
+        "x30",
+        "x7"
       ],
       "similaires": [
         "e28",
@@ -439,11 +440,11 @@
         "x8"
       ],
       "suivants": [
-        "x16",
         "x31"
       ],
       "similaires": [
-        "e3"
+        "e3",
+        "x16"
       ],
       "tags": [
         "arret",
@@ -753,12 +754,12 @@
         "x16"
       ],
       "suivants": [
-        "x18",
         "x24"
       ],
       "similaires": [
         "e24",
-        "e37"
+        "e37",
+        "x18"
       ],
       "tags": [
         "tir",
@@ -1197,11 +1198,11 @@
         "x26"
       ],
       "suivants": [
-        "x33",
         "x30"
       ],
       "similaires": [
-        "e38"
+        "e38",
+        "x33"
       ],
       "tags": [
         "pick and roll",
@@ -1421,11 +1422,10 @@
         "x27",
         "x31"
       ],
-      "suivants": [
-        "x33"
-      ],
+      "suivants": [],
       "similaires": [
-        "e38"
+        "e38",
+        "x33"
       ],
       "tags": [
         "2c2",
@@ -1467,7 +1467,8 @@
         "x31"
       ],
       "suivants": [
-        "x34"
+        "x34",
+        "x32"
       ],
       "similaires": [
         "e31"
@@ -1949,10 +1950,10 @@
       "prerequis": [
         "x43"
       ],
-      "suivants": [
+      "suivants": [],
+      "similaires": [
         "x37"
       ],
-      "similaires": [],
       "tags": [
         "press break",
         "sortie de balle",
@@ -2121,10 +2122,10 @@
         "x1",
         "x4"
       ],
-      "suivants": [
+      "suivants": [],
+      "similaires": [
         "x49"
       ],
-      "similaires": [],
       "tags": [
         "pliometrie",
         "reception",
@@ -2163,7 +2164,9 @@
       "prerequis": [
         "x1"
       ],
-      "suivants": [],
+      "suivants": [
+        "x48"
+      ],
       "similaires": [
         "e13"
       ],
@@ -2603,10 +2606,10 @@
       "prerequis": [
         "x58"
       ],
-      "suivants": [
+      "suivants": [],
+      "similaires": [
         "x60"
       ],
-      "similaires": [],
       "tags": [
         "finition",
         "contact",
@@ -2772,11 +2775,10 @@
       "prerequis": [
         "x30"
       ],
-      "suivants": [
-        "x56"
-      ],
+      "suivants": [],
       "similaires": [
-        "e48"
+        "e48",
+        "x56"
       ],
       "tags": [
         "skip pass",
@@ -3292,11 +3294,10 @@
         "x41",
         "x74"
       ],
-      "suivants": [
-        "x76"
-      ],
+      "suivants": [],
       "similaires": [
-        "e35"
+        "e35",
+        "x76"
       ],
       "tags": [
         "aide",
@@ -3337,10 +3338,11 @@
         "x40"
       ],
       "suivants": [
-        "x77"
+        "x75"
       ],
       "similaires": [
-        "e36"
+        "e36",
+        "x77"
       ],
       "tags": [
         "closeout",
@@ -3381,7 +3383,8 @@
         "x40"
       ],
       "suivants": [
-        "x91"
+        "x91",
+        "x76"
       ],
       "similaires": [
         "e32"
@@ -3806,11 +3809,10 @@
       "prerequis": [
         "x11"
       ],
-      "suivants": [
-        "x88"
-      ],
+      "suivants": [],
       "similaires": [
-        "e43"
+        "e43",
+        "x88"
       ],
       "tags": [
         "navette",
@@ -4024,11 +4026,11 @@
         "x42",
         "x63"
       ],
-      "suivants": [
+      "suivants": [],
+      "similaires": [
         "x93",
         "x260"
       ],
-      "similaires": [],
       "tags": [
         "attaque de zone",
         "poste haut",
@@ -4498,11 +4500,10 @@
         "x35",
         "x17"
       ],
-      "suivants": [
-        "x127"
-      ],
+      "suivants": [],
       "similaires": [
-        "e18"
+        "e18",
+        "x127"
       ],
       "tags": [
         "trois points",
@@ -5023,11 +5024,10 @@
         "x69",
         "x113"
       ],
-      "suivants": [
-        "x139"
-      ],
+      "suivants": [],
       "similaires": [
-        "x69"
+        "x69",
+        "x139"
       ],
       "tags": [
         "flare",
@@ -5336,11 +5336,10 @@
         "x27",
         "x121"
       ],
-      "suivants": [
-        "x123"
-      ],
+      "suivants": [],
       "similaires": [
-        "e38"
+        "e38",
+        "x123"
       ],
       "tags": [
         "2c2",
@@ -6426,11 +6425,10 @@
       "prerequis": [
         "x4"
       ],
-      "suivants": [
-        "x148"
-      ],
+      "suivants": [],
       "similaires": [
-        "e33"
+        "e33",
+        "x148"
       ],
       "tags": [
         "prevention",
@@ -6733,11 +6731,10 @@
       "prerequis": [
         "x153"
       ],
-      "suivants": [
-        "x171"
-      ],
+      "suivants": [],
       "similaires": [
-        "x15"
+        "x15",
+        "x171"
       ],
       "tags": [
         "dribble",
@@ -7434,11 +7431,10 @@
       "prerequis": [
         "x169"
       ],
-      "suivants": [
-        "x151"
-      ],
+      "suivants": [],
       "similaires": [
-        "x28"
+        "x28",
+        "x151"
       ],
       "tags": [
         "floater",
@@ -7787,11 +7783,10 @@
       "prerequis": [
         "x177"
       ],
-      "suivants": [
-        "x179"
-      ],
+      "suivants": [],
       "similaires": [
-        "x58"
+        "x58",
+        "x179"
       ],
       "tags": [
         "trois contre trois",
@@ -7832,7 +7827,8 @@
         "e43"
       ],
       "suivants": [
-        "x164"
+        "x164",
+        "x178"
       ],
       "similaires": [
         "x40"
@@ -8311,11 +8307,10 @@
       "prerequis": [
         "x184"
       ],
-      "suivants": [
-        "x188"
-      ],
+      "suivants": [],
       "similaires": [
-        "x185"
+        "x185",
+        "x188"
       ],
       "tags": [
         "baby",
@@ -8576,11 +8571,10 @@
       "prerequis": [
         "x195"
       ],
-      "suivants": [
-        "x148"
-      ],
+      "suivants": [],
       "similaires": [
-        "x49"
+        "x49",
+        "x148"
       ],
       "tags": [
         "prévention",
@@ -8840,11 +8834,10 @@
       "postes": "Tous",
       "stats": "Gainage anti-rotation",
       "prerequis": [],
-      "suivants": [
-        "x171"
-      ],
+      "suivants": [],
       "similaires": [
-        "x4"
+        "x4",
+        "x171"
       ],
       "tags": [
         "gainage",
@@ -10979,10 +10972,10 @@
       "postes": "Tous",
       "stats": "Attaques de zone réussies, tirs ouverts",
       "prerequis": [],
-      "suivants": [
+      "suivants": [],
+      "similaires": [
         "x259"
       ],
-      "similaires": [],
       "tags": [
         "zone",
         "lecture de jeu",
@@ -11060,11 +11053,10 @@
       "prerequis": [],
       "suivants": [
         "x260",
-        "x261"
-      ],
-      "similaires": [
+        "x261",
         "x257"
       ],
+      "similaires": [],
       "tags": [
         "attaque de zone",
         "lecture de jeu",
@@ -11105,11 +11097,10 @@
         "x259"
       ],
       "suivants": [
-        "x261"
-      ],
-      "similaires": [
+        "x261",
         "x92"
       ],
+      "similaires": [],
       "tags": [
         "attaque de zone",
         "pénétration",
