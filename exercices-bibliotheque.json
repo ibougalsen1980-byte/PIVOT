@@ -2247,7 +2247,7 @@
       "postes": "Tous",
       "stats": "Un contre un",
       "prerequis": [
-        "x10"
+        "x94"
       ],
       "suivants": [
         "x52",
@@ -2813,12 +2813,11 @@
       "vHard": "Un défenseur qui suit la coupe.",
       "postes": "Tous",
       "stats": "Paniers faciles",
-      "prerequis": [
-        "x15"
-      ],
+      "prerequis": [],
       "suivants": [
         "x65",
-        "x25"
+        "x25",
+        "x15"
       ],
       "similaires": [
         "e20",
@@ -2990,11 +2989,10 @@
       "stats": "Fluidité offensive",
       "prerequis": [
         "x29",
-        "x64"
-      ],
-      "suivants": [
+        "x64",
         "x93"
       ],
+      "suivants": [],
       "similaires": [
         "e20"
       ],
@@ -3380,7 +3378,7 @@
       "postes": "Tous",
       "stats": "Interceptions, déviations",
       "prerequis": [
-        "x45"
+        "x40"
       ],
       "suivants": [
         "x91"
@@ -3510,11 +3508,10 @@
       "postes": "Tous",
       "stats": "Points encaissés en transition",
       "prerequis": [
-        "x36"
-      ],
-      "suivants": [
+        "x36",
         "x81"
       ],
+      "suivants": [],
       "similaires": [
         "e39"
       ],
@@ -3554,9 +3551,11 @@
       "postes": "Tous",
       "stats": "Points encaissés en transition",
       "prerequis": [
+        "x36"
+      ],
+      "suivants": [
         "x80"
       ],
-      "suivants": [],
       "similaires": [],
       "tags": [
         "2c1",
@@ -3638,7 +3637,8 @@
       "postes": "Ailiers, Intérieurs",
       "stats": "Secondes chances",
       "prerequis": [
-        "x38"
+        "x38",
+        "x131"
       ],
       "suivants": [],
       "similaires": [],
@@ -4065,10 +4065,11 @@
       "postes": "Tous",
       "stats": "Tirs ouverts",
       "prerequis": [
-        "x69",
+        "x69"
+      ],
+      "suivants": [
         "x68"
       ],
-      "suivants": [],
       "similaires": [],
       "tags": [
         "jeu place",
@@ -4105,9 +4106,7 @@
       "vHard": "Défenseur réel qui cherche le ballon.",
       "postes": "Tous",
       "stats": "Marcher, pertes de balle",
-      "prerequis": [
-        "x10"
-      ],
+      "prerequis": [],
       "suivants": [
         "x51"
       ],
@@ -5734,10 +5733,10 @@
       "vHard": "Tip à une main sur planche mobile.",
       "postes": "Ailiers, Intérieurs",
       "stats": "Secondes chances",
-      "prerequis": [
+      "prerequis": [],
+      "suivants": [
         "x83"
       ],
-      "suivants": [],
       "similaires": [
         "x83"
       ],
@@ -5777,11 +5776,10 @@
       "postes": "Intérieurs",
       "stats": "Réceptions intérieures gênées",
       "prerequis": [
-        "x74"
-      ],
-      "suivants": [
+        "x74",
         "x133"
       ],
+      "suivants": [],
       "similaires": [
         "e35"
       ],
@@ -5821,11 +5819,11 @@
       "postes": "Tous",
       "stats": "Réceptions gênées",
       "prerequis": [
-        "x74",
-        "x132"
+        "x74"
       ],
       "suivants": [
-        "x134"
+        "x134",
+        "x132"
       ],
       "similaires": [
         "e11"
@@ -6127,7 +6125,7 @@
       "postes": "Tous",
       "stats": "Pénétrations centrales concédées",
       "prerequis": [
-        "x75"
+        "x45"
       ],
       "suivants": [
         "x134"
@@ -6824,9 +6822,7 @@
       "prerequis": [
         "x155"
       ],
-      "suivants": [
-        "x157"
-      ],
+      "suivants": [],
       "similaires": [
         "x31"
       ],
@@ -6866,7 +6862,7 @@
       "postes": "Tous",
       "stats": "Replis réussis",
       "prerequis": [
-        "x156"
+        "x36"
       ],
       "suivants": [
         "x158"
@@ -6998,11 +6994,10 @@
       "postes": "Meneur, intérieur",
       "stats": "Bonnes lectures pick and roll",
       "prerequis": [
-        "x152"
-      ],
-      "suivants": [
+        "x152",
         "x162"
       ],
+      "suivants": [],
       "similaires": [
         "x56"
       ],
@@ -7086,10 +7081,11 @@
       "postes": "Tous",
       "stats": "Disponibilités après écran",
       "prerequis": [
-        "x160"
+        "x69"
       ],
       "suivants": [
-        "x164"
+        "x164",
+        "x160"
       ],
       "similaires": [
         "x63"
@@ -7132,9 +7128,7 @@
       "prerequis": [
         "e26"
       ],
-      "suivants": [
-        "x165"
-      ],
+      "suivants": [],
       "similaires": [
         "x64"
       ],
@@ -7218,7 +7212,7 @@
       "postes": "Intérieurs, ailiers",
       "stats": "Rebonds offensifs convertis",
       "prerequis": [
-        "x163"
+        "x83"
       ],
       "suivants": [
         "x166"
@@ -9288,9 +9282,7 @@
       "vHard": "Fatigue plus intense et séries de lancers plus longues.",
       "postes": "Tous",
       "stats": "Pourcentage lancers francs, lancers francs sous pression",
-      "prerequis": [
-        "x212"
-      ],
+      "prerequis": [],
       "suivants": [],
       "similaires": [],
       "tags": [
@@ -9446,9 +9438,7 @@
       "vHard": "Cadence rapide avec opposition active sur le rebond.",
       "postes": "Tous",
       "stats": "Rebonds défensifs et relances, secondes chances",
-      "prerequis": [
-        "x216"
-      ],
+      "prerequis": [],
       "suivants": [],
       "similaires": [],
       "tags": [
@@ -10757,9 +10747,7 @@
       "postes": "Tous",
       "stats": "Fluidité offensive, tirs ouverts",
       "prerequis": [],
-      "suivants": [
-        "x259"
-      ],
+      "suivants": [],
       "similaires": [],
       "tags": [
         "espacement",
@@ -11069,9 +11057,7 @@
       "vHard": "La défense change de zone sans prévenir, à chaque possession.",
       "postes": "Tous",
       "stats": "Alignements corrects en moins de 3 secondes",
-      "prerequis": [
-        "x251"
-      ],
+      "prerequis": [],
       "suivants": [
         "x260",
         "x261"

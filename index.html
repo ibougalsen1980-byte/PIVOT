@@ -1723,6 +1723,11 @@ const I18N_EXTRA={"en":{"Attaque":"Offense","Contre la zone":"Against the zone",
   es:{"Modifier le schéma":"Editar el esquema","Aucun schéma":"Ningún esquema","Commentaire (imprimé sous le schéma)":"Comentario (impreso bajo el esquema)","Schéma de l'exercice (imprimé dans la Fiche pour le banc)":"Esquema del ejercicio (impreso en la ficha para el banco)","Titre et commentaire":"Título y comentario"},
   pt:{"Modifier le schéma":"Editar o esquema","Aucun schéma":"Nenhum esquema","Commentaire (imprimé sous le schéma)":"Comentário (impresso sob o esquema)","Schéma de l'exercice (imprimé dans la Fiche pour le banc)":"Esquema do exercício (impresso na ficha do banco)","Titre et commentaire":"Título e comentário"} };
   ["en","es","pt"].forEach(function(l){ if(!I18N[l]) return; Object.keys(add[l]).forEach(function(k){ if(I18N[l][k]===undefined) I18N[l][k]=add[l][k]; }); }); })();
+(function(){ const add={ // blocs de la séance découverte (audit du 03/12/2026 : restaient en français en EN, ES, PT)
+  en:{"Mise en train et appuis":"Warm-up and footwork","Tir en sortie de dribble":"Shooting off the dribble","3 contre 2 transition":"3 on 2 transition"},
+  es:{"Mise en train et appuis":"Calentamiento y apoyos","Tir en sortie de dribble":"Tiro tras bote","3 contre 2 transition":"Transición 3 contra 2"},
+  pt:{"Mise en train et appuis":"Aquecimento e apoios","Tir en sortie de dribble":"Lançamento após drible","3 contre 2 transition":"Transição 3 contra 2"} };
+  ["en","es","pt"].forEach(function(l){ if(!I18N[l]) return; Object.keys(add[l]).forEach(function(k){ if(I18N[l][k]===undefined) I18N[l][k]=add[l][k]; }); }); })();
 (function(){ ["en","es","pt"].forEach(function(l){ if(!I18N[l]||!I18N_EXTRA[l]) return;
   Object.keys(I18N_EXTRA[l]).forEach(function(k){ if(I18N[l][k]===undefined) I18N[l][k]=I18N_EXTRA[l][k]; }); }); })();
 function i18nPhrase(t,d,depth){
@@ -1922,9 +1927,11 @@ function startDemo(){
     DB.demo=true;
     if(!DB.profile) DB.profile={done:false,name:"",years:"",diplomas:[],level:"",category:""};
     DB.profile.done=true;
-    const t=demoTeamSeed();
     DB.teams=DB.teams||[];
-    DB.teams.push(t); DB.activeTeam=t.id;
+    // Revenir en démo après l'avoir quittée ne doit pas créer une deuxième « Équipe démo » (audit du 03/12/2026).
+    const prev=DB.teams.find(x=>x&&(x.isDemo||x.name==="Équipe démo"));
+    if(prev){ DB.activeTeam=prev.id; }
+    else { const t=demoTeamSeed(); t.isDemo=true; DB.teams.push(t); DB.activeTeam=t.id; }
     save();
   }catch(e){}
   try{sfx("net");}catch(e){}
@@ -2108,6 +2115,9 @@ async function deleteAccount(){
   location.reload();
 }
 function lockApp(){
+  // Mode découverte : aucun compte n'est ouvert, « Se déconnecter » ne faisait rien après confirmation (audit du 03/12/2026).
+  // On quitte la démo et on revient à l'écran de connexion.
+  if(isDemo()){ if(confirm(L3("Quitter le mode découverte et revenir à l'écran de connexion ?","Leave discovery mode and go back to the sign-in screen?","¿Salir del modo descubrimiento y volver a la pantalla de inicio de sesión?","Sair do modo descoberta e voltar ao ecrã de início de sessão?"))){ DB.demo=false; save(); _authMode="login"; supaUser=null; render(); } return; }
   if(supaOn()){ if(confirm("Se déconnecter de ton compte sur cet appareil ?")){ try{ supa.auth.signOut(); }catch(e){} supaUser=null; _cloudLoaded=false; render(); } return; }
   if(DB.auth&&DB.auth.hash){ _authed=false; render(); }
 }
@@ -5646,7 +5656,7 @@ function renderTactics(){
                                                                                                         </div>
     <div class="toolbar" id="pencolors" style="align-items:center">
       <span style="font-size:11px;color:var(--muted);margin-right:2px">Couleur</span>
-      ${["#ffffff","#e8631f","#ffd23f","#3a86ff","#111111"].map(c=>`<button class="pcolor" data-col="${c}" aria-label="Couleur ${({"#ffffff":"blanc","#e8631f":"orange","#ffd23f":"jaune","#3a86ff":"bleu","#111111":"noir"})[c]||c}" title="Couleur ${({"#ffffff":"blanc","#e8631f":"orange","#ffd23f":"jaune","#3a86ff":"bleu","#111111":"noir"})[c]||c}" style="width:26px;height:26px;border-radius:50%;border:2px solid ${tac.penColor===c?'#fff':'rgba(0,0,0,.2)'};background:${c};cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.3)"></button>`).join("")}
+      ${["#ffffff","#e8631f","#ffd23f","#3a86ff","#111111"].map(c=>{const nm=({"#ffffff":L3("Couleur blanc","White","Blanco","Branco"),"#e8631f":L3("Couleur orange","Orange","Naranja","Laranja"),"#ffd23f":L3("Couleur jaune","Yellow","Amarillo","Amarelo"),"#3a86ff":L3("Couleur bleu","Blue","Azul","Azul"),"#111111":L3("Couleur noir","Black","Negro","Preto")})[c]||c; return `<button class="pcolor" data-col="${c}" aria-label="${nm}" title="${nm}" style="width:32px;height:32px;border-radius:50%;border:2px solid ${tac.penColor===c?'#fff':'rgba(0,0,0,.2)'};background:${c};cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.3)"></button>`;}).join("")}
     </div>
     <div id="courtWrap"></div>
     <div class="row between" style="margin-top:8px">
