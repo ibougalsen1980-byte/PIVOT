@@ -1,0 +1,29 @@
+# PIVOT
+
+> PIVOT est l'assistant du coach de basket. Une application web et Android pour préparer les séances, gérer l'effectif, suivre les matchs en direct et dessiner la tactique, avec un assistant IA qui répond aux questions de coaching.
+
+PIVOT s'adresse aux entraîneurs de basket, en particulier ceux qui encadrent des équipes de jeunes en club. L'application a été conçue par Ibrahima Sarr, entraîneur diplômé de basket-ball (équipe U18 du Stade Roubaisien) et éducateur spécialisé.
+
+## Ce que fait PIVOT
+
+- Séance : bibliothèque d'exercices classés par âge, niveau et objectif, avec fiche pédagogique pour chaque exercice. Préparation de séances complètes.
+- Effectif : gestion des joueurs de l'équipe et appel à l'entraînement.
+- Match : suivi en direct (score, tirs, rebonds, pertes de balle), feuille de statistiques par joueur et saisie vocale des actions.
+- Tactique : plaquette tactique numérique pour tracer des systèmes et déplacer les joueurs sur le terrain.
+- Assistant IA : un coach virtuel qui répond aux questions sur l'entraînement, la progression et la gestion d'équipe.
+- Posture et protection de l'enfance : la psychologie de l'enfant, du pré-adolescent et de l'adolescent, avec des repères concrets pour ajuster sa posture de coach à chaque âge. Méthode exportable en PDF pour le staff.
+- Ressources : contenus sur la préparation physique, la santé du jeune sportif et des références.
+- Gestion de plusieurs équipes depuis le même compte.
+- Application disponible en français, anglais, espagnol et portugais.
+
+## Accès et tarifs
+
+- Mode découverte sans compte pour essayer l'application.
+- Abonnements sans engagement, renouvelés automatiquement : 2,99 € la semaine, 8,99 € le mois, 79,99 € l'année. Paiement en ligne sur le site, ou via Google Play dans l'app Android.
+- Offre club : un code d'accès par entraîneur, sur devis.
+
+## Liens
+
+- Application web : https://pivotcoach.netlify.app
+- Application Android : https://play.google.com/store/apps/details?id=app.netlify.pivotcoach.twa
+- Contact : ibrahima@ibrahimasarr.fr
